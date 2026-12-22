@@ -28,7 +28,6 @@
     {"matchManagers": ["pip_requirements"], "matchUpdateTypes": ["minor", "patch"], "automerge": true}
   ],
   "platformAutomerge": true,
-  "schedule": ["before 6am on monday"],
   "prConcurrentLimit": 4,
   "labels": ["dependencies"]
 }
